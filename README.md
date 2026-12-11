@@ -1,19 +1,16 @@
 ## Hi there 👋
 
-I'm Simone, Applied Physics student at Alma Mater Studiorum, Bologna.
+I'm Simone Santoro, a PhD student at the **University of Pisa**, affiliated with **INFN - Bologna**.
 
-- 🌱 I’m currently learning about physical application to medicine and biological systems. Focusing especially on the implementation of AI models for medical image processing.
-
-- 📫 How to Reach Me: [![Mail](https://img.shields.io/badge/simone.santoro7@studio.unibo.it-0078D4?style=social&logo=microsoft-outlook)](mailto:simone.santoro7@studio.unibo.it)
+- 🔬 My research focuses on deep learning for medical imaging, specifically generative models for the synthesis and reconstruction of diffusion MRI (DWI/DTI) data.
+- 🧠 I work with large-scale neuroimaging datasets such as HCP and ADNI, training models on HPC infrastructure.
+- 📫 How to reach me: [![Mail](https://img.shields.io/badge/simone.santoro@phd.unipi.it-0078D4?style=flat&logo=minutemailer&logoColor=white)](mailto:simone.santoro@phd.unipi.it)
 
 ## Tools
 
- |**Languages**| [![image](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/) [![image](https://img.shields.io/badge/LaTeX-47A141?style=flat&logo=LaTeX&logoColor=white)](https://www.latex-project.org/)|
- |:--|:--:|
-|**IDEs/Editors**|  [![image](https://img.shields.io/badge/Overleaf-342B029?style=flat&logo=overleaf&logoColor=white)](https://it.overleaf.com/)![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)[![image](https://img.shields.io/badge/Jupyter-F37626.svg?&style=flat&logo=Jupyter&logoColor=white)](https://jupyter.org/)|
-|**Version Control** |[![image](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/)![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)|
-|**OS**| [![image](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/it-it/windows/)|
-
-## Past Projects
-
-- *PyTorch implementation of an approximated Bayesian U-Net for segmenting multiple sclerosis lesions in Brain MRI Scans.* [![code](http://img.shields.io/badge/code-Brain_MRI_Segmentation-blue.svg)](https://github.com/SimoneSantoro21/Brain_MRI_Segmentation)
+|**Languages**| [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/) [![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=flat&logo=LaTeX&logoColor=white)](https://www.latex-project.org/) |
+|:--|:--:|
+|**Deep Learning**| [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/) |
+|**HPC & Containers**| [![SLURM](https://img.shields.io/badge/SLURM-0E4C92?style=flat)](https://slurm.schedmd.com/) [![HTCondor](https://img.shields.io/badge/HTCondor-B31B1B?style=flat)](https://htcondor.org/) [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/) [![Apptainer](https://img.shields.io/badge/Apptainer-1D355E?style=flat)](https://apptainer.org/) |
+|**Version Control**| [![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)](https://github.com/) |
+|**OS**| [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.kernel.org/) [![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows/) |
